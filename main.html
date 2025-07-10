@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="author" content="Christopher Glenn Merza">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forest Lawn Memorial Park</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="icon" href="images/flmp-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+     <h1 class="logo_title">
+      <a href="#home" class="logo-link">
+       <img src="./images/flmp-logo.png" alt="Forest Lawn Logo" class="logo_img" /> </a>
+  Forest Lawn Memorial Park
+     </h1>
+     
+        <!-- Theme Toggle Button -->
+      <div class="theme-toggle">
+          <button id="themeToggleBtn">
+            <span class="theme-icon">☀</span> 
+            <span class="theme-arrow">▼</span>
+          </button>
+
+        <div class="theme-dropdown hidden">
+          <button onclick="setTheme('light')">☀ Light</button>
+          <button class="moon-icon" onclick="setTheme('dark')">☾ Dark</button>
+          <button onclick="setTheme('auto')">⚙ Auto</button>
+        </div>
+     </div>
+
+      <!-- Burger Menu Button (Mobile) -->
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#announcements" class="nav-link">Announcements</a></li>
+          <li><a href="#agents" class="nav-link">Agents</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME / HERO SECTION -->
+  <section id="home">
+    <div class="hero">
+      <div class="text">
+        <h1 class="main_title">Forest Lawn Memorial Park</h1>               
+        <p id="sub_title">Ang Binago at Higit na Pinagandang Memorial Park!</p>
+        <p class="download_title">Download our Mobile App</p>
+        <div class="download">
+          <div class="store">
+          <img src="./images/google-play.png" alt="Google Play Logo" class="google-play_img"/>
+         <a href="https://play.google.com/store/apps/details?id=com.mobile.legends" class="download_button" target="_blank">Download on Google Play</a>
+          </div>
+          <div class="store">
+          <img src="./images/app-store.png" alt="App Store Logo" class="app-store_img"/>
+         <a href="https://apps.apple.com/ph/app/mobile-legends-bang-bang/id1160056295" class="download_button ios_button" target="_blank">Available on the App Store</a>
+          </div>
+        </div>
+      </div>
+      <div class="slideshow-container">
+        <!-- JavaScript will load images here -->
+      </div>
+      <div class="dots-container"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+<section id="about">
+  <h2 class="about-us-h2">About Us</h2>
+
+  <!-- Philosophy Section -->
+<div class="about-us-content">
+  <div class="about-item row">
+    <img src="./images/about-us.png" alt="Philosophy Image" class="about-img animate-from-left" />
+      <div class="about-text animate-from-right">
+        <p class="philosophy-title">Towards this goal, Forest Lawn Memorial Park aspires to exemplify a philosophy which emphasize.</p>
+          <div class="philosophy">
+            <div class="philosophy-item">
+              <div class="acronym">F</div>
+              <div class="philosophy-text">Fair Dealing with Clients</div>
+            </div> 
+            <div class="philosophy-item">
+              <div class="acronym">L</div>
+              <div class="philosophy-text">Lasting Guardianship</div>
+            </div>
+            <div class="philosophy-item">
+              <div class="acronym">M</div>
+              <div class="philosophy-text">Memorialization with Dignity and Expertise</div>
+            </div>
+            <div class="philosophy-item">
+              <div class="acronym">P</div>
+              <div class="philosophy-text">Personalized Service</div>
+            </div>
+        </div>
+      </div>
+  </div>
+
+  <!-- Mission Section -->
+  <div class="about-item row mission-section">
+    <div class="about-text animate-from-left">
+      <h3 class="title-h3">Forest Lawn Memorial Park <br /><span class="highlight">Mission</span></h3>
+      <p class="about-text-p">
+        The Forest Lawn Memorial Park is committed to promoting 
+        general acceptance to the concepts of memorialization and 
+        pre-need planning. It is committed to support community 
+        building through partnership with the local community in 
+        the furtherance of higher level of education, spiritual, 
+        environment, economic and aesthetic values.
+      </p>
+    </div>
+    <img src="./images/mission.png" alt="Mission Image" class="about-img-2 animate-from-right" />
+  </div>
+
+  <!-- Vision Section -->
+  <div class="about-item row">
+    <img src="./images/vision.png" alt="Vision Image" class="about-img-3 animate-from-left" />
+    <div class="about-text animate-from-right">
+      <h3 class="title-h3">Forest Lawn Memorial Park <br /><span class="highlight">Vision</span></h3>
+      <p class="about-text-p">
+        An Organization that is committed to provide the residents
+        of Rodriguez (formerly Montalban) San Mateo, Marikina, 
+        Quezon City and its nearby key localities the cleanest and
+        the most modern memorial park. At the same time, to 
+        provide the best quality of service in partnership with its 
+        sales agents, clientele and determination to completely 
+        develop a memorial park that is
+      </p>
+    </div>
+  </div>
+
+  <!-- Board of Directors -->
+  <div class="board-directors">
+    <h3 class="title-h3">Forest Lawn Memorial Park <br /><span class="highlight-bod">Board of Directors</span></h3>
+    <div class="board-grid">
+      <div class="board-card">JAMIE C. FERNANDEZ<br /><small class="small-text">Chairman/CEO</small></div>
+      <div class="board-card">MANUEL F. CRUZ<br /><small class="small-text">President/Managing Director</small></div>
+      <div class="board-card">RENATO M. MERCADO<br /><small class="small-text">Vice President/Treasurer</small></div>
+      <div class="board-card">TEOFILO A. ABEJO II<br /><small class="small-text">Asst. Corporate Secretary</small></div>
+      <div class="board-card">PAUL P. SAGAYO JR.<br /><small class="small-text">Asst. Corporate Secretary</small></div>
+      <div class="board-card">MA. JOANAH L. PEREZ<br /><small class="small-text">AVP</small></div>
+    </div>
+  </div>
+</div> 
+</section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery">
+    <h2 class="gallery-h2">Gallery</h2>
+     <div class="gallery-content"></div>
+      <h3 class="gallery-title-h3">Forest Lawn Memorial Park</h3>
+       <div class="gallery-grid">
+
+  <!-- Crematorium -->
+  <div class="gallery-item animate-from-bottom" >
+    <img src="./images/crematorium.jpg" alt="Crematorium">
+    <div class="gallery-info">
+      <h3 class="gallery-h3">Crematorium</h3> 
+      <div class="button-row">
+      <button class="toggle-desc-btn">Show More ▼</button>
+      <a href="#contact" class="contact-btn">Need Help? Contact Us</a>
+      </div>
+      <p class="gallery-desc hidden">
+        Forest Lawn Memorial Park offers cremation services by appointment, either through our on-site facilities or our marketing office.<br /><br />
+        After cremation, families have several meaningful options for the ashes. These may include placing them in a dedicated memorial within the park, keeping them at home in an urn, or respectfully scattering them in a location of significance.<br /><br />
+        Our team is here to guide you in choosing the best tribute, whether within the cremation grounds or another peaceful space across our memorial park.
+      </p>
+    </div>  
+  </div>
+
+  <!-- Chaplet -->
+  <div class="gallery-item animate-from-bottom">
+    <img src="./images/chaplet.jpg" alt="Chaplet">
+    <div class="gallery-info">
+      <h3 class="gallery-h3">Chaplet</h3>
+      <div class="button-row">
+      <button class="toggle-desc-btn">Show More ▼</button>
+      <button class="gallery-btn" onclick="openModal('chaplet')">Pre-need Chaplet Pricelist</button>
+      </div>
+      <p class="gallery-desc hidden">
+        The Chaplet is a quiet sanctuary within the memorial park, ideal for private prayers and peaceful remembrance. Surrounded by serene architecture and green spaces, it offers families a tranquil atmosphere for spiritual reflection.<br /><br />
+        Whether used for intimate gatherings or quiet moments alone, the Chaplet provides a sacred space to honor and reconnect with cherished memories.
+      </p>
+    </div>
+  </div>
+
+  <!-- Columbarium -->
+  <div class="gallery-item animate-from-bottom">
+    <img src="./images/columbarium.jpg" alt="Columbarium">
+    <div class="gallery-info">
+      <h3 class="gallery-h3">Columbarium</h3>
+      <div class="button-row">
+      <button class="toggle-desc-btn">Show More ▼</button>
+      <button class="gallery-btn" onclick="openModal('columbarium')">Columbarium Pricelist</button>
+      </div>
+      <p class="gallery-desc hidden">
+        A columbarium is a special structure where urns containing cremated remains are respectfully placed in individual niches.<br /><br />
+        It offers families a serene location to visit and reflect, providing a dignified alternative to keeping ashes at home or scattering them.<br /><br />
+        At Forest Lawn, our columbarium ensures that your loved one’s memory is honored in a secure and peaceful environment, with spaces that can be reserved in advance.
+      </p>
+    </div>
+  </div>
+
+  <!-- Lawn Lots -->
+  <div class="gallery-item animate-from-bottom">
+    <img src="./images/lawn-lots.jpg" alt="Lawn Lots">
+    <div class="gallery-info">
+      <h3 class="gallery-h3">Lawn Lots</h3>
+      <div class="button-row">
+      <button class="toggle-desc-btn">Show More ▼</button>
+      <button class="gallery-btn" onclick="openModal('lawn')">Lawn Lots Pricelist</button>
+      </div>
+      <p class="gallery-desc hidden">
+        Lawn Lots offer a traditional and timeless resting place within expansive open grounds. Framed by tall trees, manicured gardens, and peaceful walkways, they provide a serene environment for families to gather and remember.<br /><br />
+        These lots are designed with simplicity and dignity in mind, offering a lasting tribute surrounded by nature’s calm beauty.
+      </p>
+    </div>
+  </div>
+
+  <!-- Garden Niches -->
+  <div class="gallery-item animate-from-bottom">
+    <img src="./images/garden-niches.jpg" alt="Garden Niches">
+    <div class="gallery-info">
+      <h3 class="gallery-h3">Garden Niches</h3>
+      <div class="button-row">
+      <button class="toggle-desc-btn">Show More ▼</button>
+       <button class="gallery-btn" onclick="openModal('garden')">At-need Garden Niches Pricelist</button>
+      </div>
+      <p class="gallery-desc hidden">
+        Garden Niches provide an elegant above-ground option for families choosing to inter urns in a natural setting. Located within beautifully landscaped gardens, each niche is a peaceful space that blends tranquility with thoughtful design.<br /><br />
+        It’s a meaningful and lasting way to preserve your loved one’s memory in a space embraced by nature and serenity.
+      </p>
+    </div>
+  </div>
+</div>
+
+  <h3 class="gallery-h3-slideshow" style="text-align:center; margin: 30px 0 15px;">Forest Lawn Memorial Park Amenities</h3>
+    <div class="slideshow-container amenities-slideshow animate-from-left">
+      <!-- Same slideshow code reused as in hero section -->
+    </div>
+      <div class="dots-container"></div>
+ </section>
+
+  <!-- Modal -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal()">&times;</button>
+    <h3 class="modal-title"></h3>
+    <img id="modal-image" src="" alt="Pricelist" />
+  </div>
+</div>
+
+  <!-- ANNOUNCEMENTS SECTION -->
+  <section id="announcements">
+  <h2>Announcements</h2>
+  <h3 class="announcement-title-h3">Forest Lawn Memorial Park</h3>
+  <div class="announcement-container">
+    <div class="announcement-card" data-title="New Lawn Lots Available in Phase 3" data-content="Forest Lawn Memorial Park is pleased to announce the availability of newly developed lawn lots located in Phase 3 of our property. These lots are thoughtfully designed to offer not only a dignified final resting place but also a peaceful environment surrounded by nature. With scenic views, well-maintained pathways, and convenient access points, this new phase provides an ideal location for families who seek serenity and beauty in commemorating their loved ones. Reserve now to secure your preferred space in this newly opened section." >
+      <h3>New Lawn Lots Available in Phase 3</h3>
+      <p>Forest Lawn Memorial Park is pleased to announce the availability of newly developed lawn lots located in Phase 3 of our property. These lots are thoughtfully designed to offer not only a dignified final resting place but also a peaceful environment surrounded by nature. With scenic views, well-maintained pathways, and convenient access points, this new phase provides an ideal location for families who seek serenity and beauty in commemorating their loved ones. Reserve now to secure your preferred space in this newly opened section.</p>
+      <button class="read-more-btn">Read More</button>
+    </div>
+    <div class="announcement-card" data-title="Holiday Office Schedule" data-content="Please be informed that the Forest Lawn Memorial Park main and marketing offices will be closed on November 1 and 2 in observance of All Saints’ Day and All Souls’ Day. This is to allow our staff and visitors to take time in honoring and remembering their departed loved ones. We encourage everyone to plan visits or transactions ahead of time. Regular operations will resume on the next working day. Thank you for your understanding and continued support.">
+      <h3>Holiday Office Schedule</h3>
+      <p>Please be informed that the Forest Lawn Memorial Park main and marketing offices will be closed on November 1 and 2 in observance of All Saints’ Day and All Souls’ Day. This is to allow our staff and visitors to take time in honoring and remembering their departed loved ones. We encourage everyone to plan visits or transactions ahead of time. Regular operations will resume on the next working day. Thank you for your understanding and continued support.</p>
+      <button class="read-more-btn">Read More</button>
+    </div>
+    <div class="announcement-card" data-title="Weather Advisory" data-content="Due to the ongoing heavy rains and unpredictable weather conditions, please be advised that certain areas within Forest Lawn Memorial Park may be temporarily inaccessible for safety reasons. We are closely monitoring the situation and implementing necessary precautions to ensure the well-being of all our visitors and staff.
+    For the latest updates regarding park accessibility, announcements, and advisories, kindly follow and regularly check our official Facebook page. We appreciate your understanding and cooperation during this time.">
+      <h3>Weather Advisory</h3>
+      <p>Due to the ongoing heavy rains and unpredictable weather conditions, please be advised that certain areas within Forest Lawn Memorial Park may be temporarily inaccessible for safety reasons. We are closely monitoring the situation and implementing necessary precautions to ensure the well-being of all our visitors and staff.
+      For the latest updates regarding park accessibility, announcements, and advisories, kindly follow and regularly check our official Facebook page. We appreciate your understanding and cooperation during this time.</p>
+      <button class="read-more-btn">Read More</button>
+    </div>
+    <div class="announcement-card" data-title="Maintenance Schedule / Roadworks" data-content="“Scheduled Maintenance – Crematorium Area”
+          Please be informed that the crematorium road will undergo improvements from July 10 to July 12, 2025. Apologies for the inconvenience.">
+      <h3>Maintenance Schedule / Roadworks</h3>
+      <p>“Scheduled Maintenance – Crematorium Area”
+          Please be informed that the crematorium road will undergo improvements from July 10 to July 12, 2025. Apologies for the inconvenience.</p>
+      <button class="read-more-btn">Read More</button>
+    </div>
+    <div class="announcement-card" data-title="Mass Offerings / Community Events" data-content="“All Saints' Day Memorial Mass – November 1, 2025”
+          Join us at Forest Lawn Memorial Park for our annual All Saints’ Day Mass. Bring flowers, light candles, and spend time with your loved ones.">
+      <h3>Mass Offerings / Community Events</h3>
+      <p>“All Saints' Day Memorial Mass – November 1, 2025”
+          Join us at Forest Lawn Memorial Park for our annual All Saints’ Day Mass. Bring flowers, light candles, and spend time with your loved ones.</p>
+      <button class="read-more-btn">Read More</button>
+    </div>
+    <div class="announcement-card" data-title="Price Adjustment Advisory" data-content="“Upcoming Price Increase – Effective September 1, 2025”
+          Due to development improvements, prices of Columbarium and Chaplet units will be adjusted. Reserve early to lock in current rates.">
+      <h3>Price Adjustment Advisory</h3>
+      <p>“Upcoming Price Increase – Effective September 1, 2025”
+          Due to development improvements, prices of Columbarium and Chaplet units will be adjusted. Reserve early to lock in current rates.</p>
+      <button class="read-more-btn">Read More</button>
+    </div>
+  </div>
+</section>
+
+<!-- Announcement Modal -->
+<div id="announcementModal" class="modal hidden">
+  <div class="modal-content">
+    <button class="close" onclick="closeAnnouncementModal()">&times;</button>
+    <h3 class="modal-title" id="announcementModalTitle"></h3>
+    <p id="announcementModalBody"></p>
+  </div>
+</div>
+
+ <!-- AGENTS SECTION -->
+<section id="agents">
+  <h2 class="agents-h2">Agents</h2>
+  <h3 class="agents-subtitle">Forest Lawn Memorial Park</h3>
+
+  <div class="agents-grid">
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+    <div class="agent-card animate-from-bottom">
+      <img src="./images/profile-placeholder.png" alt="Agent" class="agent-img">
+      <p class="agent-name">Agent Name</p>
+      <p class="agent-contact">(Contact Number)</p>
+    </div>
+  </div>
+
+  <h3 class="agents-subtitle second-sub">Forest Lawn Memorial Park</h3>
+  <div class="top-groups-grid">
+    <div class="top-card animate-from-bottom">
+      <img src="./images/top-placeholder.png" alt="Top Agents" class="top-img">
+      <h4>Top Agents</h4>
+    </div>
+    <div class="top-card animate-from-bottom">
+      <img src="./images/top-placeholder.png" alt="Top Sales Group" class="top-img">
+      <h4>Top Sales Group</h4>
+    </div>
+    <div class="top-card animate-from-bottom">
+      <img src="./images/top-placeholder.png" alt="Top Division Manager" class="top-img">
+      <h4>Top Division Manager</h4>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <h2 class="contact-h2">Contact Us</h2>
+  <h3 class="contact-subtitle">Forest Lawn Memorial Park</h3>
+
+  <div class="contact-container">
+    <!-- Contact Information -->
+    <div class="contact-info-box animate-contact-left">
+      <h4 class="info-title">Reach us in our</h4>
+      <p class="office-label">Main Office</p>
+      <p class="office-address">Mayon Street, Brgy. San Jose, Rodriguez (Formerly Montalban), Rizal</p>
+
+      <p class="office-label">Marketing Office</p>
+      <p class="office-address">Room 310, 3rd Floor F&L Centre 2211, Commonwealth Ave. Q.C.</p>
+
+      <h4 class="info-title-call-us">Call Us</h4>
+      <div class="contact-numbers">
+        <ul>
+          <li>(02) 7933-7962</li>
+          <li>(02) 8516-0897</li>
+          <li>(02) 8931-6910</li>
+          <li>(02) 8404-9425</li>
+        </ul>
+        <ul>
+          <li>(02) 8724-3958</li>
+          <li>(02) 8664-3291</li>
+          <li>(02) 8475-8656</li>
+          <li>(02) 8330-6756</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-box animate-contact-right">
+      <h4 class="form-title">Send us a quick message</h4>
+      <p class="form-subtitle">If you have questions, concerns, or would like to request more details, feel free to send us a message below.</p>
+      <form>
+        <div class="form-row">
+          <input type="text" name="fullName" placeholder="Full Name" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <div class="form-row">
+          <input type="tel" name="phone" placeholder="Phone" required />
+          <input type="text" name="subject" placeholder="Subject" required />
+        </div>
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER SECTION -->
+<footer class="footer-section">
+  <div class="footer-container">
+    <div class="footer-brand animate-footer-left">
+      <img src="./images/flmp-logo.png" alt="Forest Lawn Logo" class="footer-logo"/>
+      <p class="footer-tagline">Forest Lawn Memorial Park</p>
+      <p class="footer-desc">Ang Binago at Higit na Pinagandang Memorial Park!</p>
+      <a href="https://www.facebook.com/forestlawnmp" target="_blank" aria-label="Facebook" class="svg-facebook-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 50 50" fill="none">
+          <circle cx="25" cy="25" r="25" fill="currentColor"/> 
+          <g transform="translate(8, 6) scale(0.75)"> 
+           <path d="M28.5 15H32V10.3C31.4 10.2 29.3 10 26.9 10C21.9 10 18.6 12.7 18.6 17.5V21H14V26.3H18.6V40H24.2V26.3H28.5L29.2 21H24.2V18C24.2 16.4 24.6 15 28.5 15Z" fill="white"/>
+          </g>
+        </svg>
+      </a>
+      <a href="https://www.instagram.com/forestlawnmemorialpark.gold?igsh=MWZodjEyaG80MW11dA==" target="_blank" aria-label="Instagram" class="svg-instagram-icon">
+  <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 50 50" fill="none">
+    <circle cx="25" cy="25" r="25" fill="currentColor"/>
+    <g transform="translate(11, 12) scale(1.1)">
+      <path fill="white" d="M17.5,0h-10A7.5,7.5,0,0,0,0,7.5v10A7.5,7.5,0,0,0,7.5,25h10A7.5,7.5,0,0,0,25,17.5v-10A7.5,7.5,0,0,0,17.5,0Zm5,17.5a5,5,0,0,1-5,5h-10a5,5,0,0,1-5-5v-10a5,5,0,0,1,5-5h10a5,5,0,0,1,5,5ZM12.5,6.25A6.25,6.25,0,1,0,18.75,12.5,6.26,6.26,0,0,0,12.5,6.25Zm0,10.42A4.17,4.17,0,1,1,16.67,12.5,4.17,4.17,0,0,1,12.5,16.67ZM18.75,5a1.25,1.25,0,1,1-1.25,1.25A1.25,1.25,0,0,1,18.75,5Z"/>
+    </g>
+  </svg>
+</a>
+
+    </div>
+
+    <div class="footer-links animate-footer-left">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#agents">Agents</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-map animate-footer-right">
+      <h4>Sitemap</h4>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11896.862478671646!2d121.125927!3d14.744117!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397bb26323ef7dd%3A0xd77e4099c628aa3a!2sForest%20Lawn%20Memorial%20Park%20by%20Mylene!5e1!3m2!1sen!2sus!4v1750479447681!5m2!1sen!2sus"
+        width="100%"
+        height="200"
+        style="border:0; border-radius: 12px; box-shadow: 0 0 5px 2px rgba(0,0,0,0.2);"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>©2025 Forest Lawn Memorial Park. All Rights Reserved</p>
+  </div>
+</footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
